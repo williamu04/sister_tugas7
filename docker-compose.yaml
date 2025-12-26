@@ -1,0 +1,9 @@
+services:
+  graphql-api:
+    build: .
+    ports:
+      - "4000:4000"
+    environment:
+      - PORT=4000
+    container_name: graphql-lightweight-api
+    restart: unless-stopped

@@ -1,0 +1,8 @@
+node_modules/
+*.log
+.env
+.env.local
+dist/
+.DS_Store
+package-lock.json
+bun.lock
